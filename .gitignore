@@ -1,0 +1,7 @@
+*
+!.gitignore
+!WinPreflight.cs
+!Comparison.cs
+!Tests.cs
+!README.md
+!build.cmd
